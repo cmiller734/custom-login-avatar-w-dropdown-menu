@@ -1,0 +1,52 @@
+/* Custom Menu Avatar CSS. This will obviously need to be edited to match the HTML of your individual site - it is only a starting template. */
+/* includes styling for "Log In" link itself - of course you can delete any CSS you don't need
+
+/* Avatar style (apply only when JS adds the class) */
+#menu-item-8207 > .hfe-has-submenu-container > a.hfe-menu-item.avatar-initials {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #D2A48B;
+    color: #f9f9f6 !important;
+    border-radius: 50%;
+    font-weight: bold;
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 0;
+    margin: 0 10px;
+    transition: background 0.2s, color 0.2s;
+    overflow: hidden;
+}
+
+/* ------ SHOW / HIDE DROPDOWN ----- */
+
+/* Hide dropdown if not logged in */
+#menu-item-8207:not(.avatar-has-dropdown) > ul.sub-menu {
+    display: none !important;
+}
+
+/* Show dropdown only when avatar is present (logged in) */
+#menu-item-8207.avatar-has-dropdown > ul.sub-menu {
+    display: block;
+}
+
+/* ------ DELETE THESE IF NOT NEEDED ----- */
+
+/* "Log In" link, no avatar styling */
+#menu-item-8207 > .hfe-has-submenu-container > a.hfe-menu-item {
+    background: none;
+    color: #f9f9f6 !important;
+    border-radius: 0;
+    width: auto;
+    height: auto;
+    font-weight: normal;
+}
+/* button color overrides */
+.image-feature figcaption span {
+	background-color: #622120;
+	font-size:15px;	
+	font-weight:normal
+} 
