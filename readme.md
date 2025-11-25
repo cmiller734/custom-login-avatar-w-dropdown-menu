@@ -1,6 +1,6 @@
 # Wordpress - Custom Login Avatar With Dropdown Menu Plugin
 
-This WordPreess plugin replaces the default "Log In" menu text with a user's initials when they are logged in. It is useful for replacing a simple "Log In"/"Log Out" button in place of a dropdown menu which appears when a user is logged in.
+This WordPress plugin replaces the default "Log In" menu text with a user's initials when they are logged in. It is useful for replacing a simple "Log In"/"Log Out" button in place of a dropdown menu which appears when a user is logged in.
 
 Logged out:  
 
