@@ -2,12 +2,13 @@
 
 This WordPreess plugin replaces the default "Log In" menu text with a user's initials when they are logged in. It is useful for replacing a simple "Log In"/"Log Out" button in place of a dropdown menu which appears when a user is logged in.
 
-Logged out:
+Logged out:  
 
-![An image showing a "log in" button](images/logged-out.png)
+![An image showing a "log in" button](images/logged-out.png).  
+ 
+Logged in:  
+![An image showing a "log out" menu under a "user initials" avatar](images/logged-in.png). 
 
-Logged in:
-![An image showing a "log out" menu under a "user initials" avatar](images/logged-in.png)
 
 ## How do I use this plugin?
 
